@@ -1,3 +1,7 @@
+Need Statement:
+
+Make a music bot which is semiautomatic and should be portable to move easily .It should be user- friendly to use and  hygenic  .should not be exceed the volume of 8 cubic feet,it's drum   pad size should be less than diameter of 40cm and should be less than 2kg .Budget should not exceed Rs.5,000 to build.while doing on or off it should give indication,it should work on DC power source. Itshould produce drum beats in patterns and have different drum sound beats.
+
 # 1.1 Question and Answer
 
 |1 | should the music bot be automatic or semiautomatic or manual | the bot should be semiautomatic | Objective |   |  
