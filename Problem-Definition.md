@@ -1,4 +1,4 @@
-  # 1.1 Question and Answer
+# 1.1 Question and Answer
 
 |1 | should the music bot be automatic or semiautomatic or manual | the bot should be semiautomatic | Objective |   |  
 |-- | -- | -- | -- | -- | --|
