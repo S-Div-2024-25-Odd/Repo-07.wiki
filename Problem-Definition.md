@@ -14,3 +14,4 @@
 |11 | it should have a indication or not? | indication will be there |   | functions |  
 |12 | what other features expected? | it can change patterns, it have different drum sound beat |   | functions |  
 
+# 1.2 Basic Survey and requirements
