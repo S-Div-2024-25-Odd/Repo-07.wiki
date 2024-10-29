@@ -1,24 +1,23 @@
-# 2.11 Establishing Means –Morphological Chart
+Need Statement:
 
-|Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
-|---|---|---|---|---|---|
-|1 | BATTERY | primary(non - rechargeable )battery |secondary(rechargeable )battery | flow battery | solid-state| batteries|
-|2 | MOTORS | DC motor | SERVO motor | stepper motor | parallel(shunt)motor|
-|3 | INDICATOR | LED | BUZZER | BEEP SOUND | SCREEN|
-|4 | DRUM STICKS | MARCHING DRUM STICKS | FIBER STICKS | MALLETS | BRUSHES|
-|5 | SENSORS | ULTRASONIC SENSORS | INFRARED SOUND SENSOR | PIEZOELECTRIC SOUND SENSOR | OPTICAL SOUND SENSOR|
-|6 | STAND | WOODEN WHEELS | RUBBER STAND | STEEL STAND | PLASTIC WHEELS|
+Make a music bot which is semiautomatic and should be portable to move easily .It should be user- friendly to use and  hygenic  .should not be exceed the volume of 8 cubic feet,it's drum   pad size should be less than diameter of 40cm and should be less than 2kg .Budget should not exceed Rs.5,000 to build.while doing on or off it should give indication,it should work on DC power source. Itshould produce drum beats in patterns and have different drum sound beats.
 
-# 2.12 Concept Design
+# 1.1 Question and Answer
 
-|Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
+|1 | should the music bot be automatic or semiautomatic or manual | the bot should be semiautomatic | Objective |   |  
 |-- | -- | -- | -- | -- | --|
-|1 | BATTERY | PRIMARY BATTERY (NON RECHARGEABLE) | SECONDARY RECHARGEABLE BATTERY | FLOW BATTERY | SOLID STATE BATTERY|
-|1 | MOTOR | STEPPER MOTOR | SERVO MOTOR | DC MOTOR | PARALLEL(SHUNT)MOTOR|
-|3 | INDICATOR | BEEP SOUND | LED | BUZZER | SCREEN|
-|4 | SENSORS | INFRARED SOUND SENSOR | PIEZOELECTRIC SOUND SENSOR | OPTICAL SOUND SENSOR | ULTRASONIC SOUND SENSOR|
-|5 | DRUM STICKS | BRUSHES | MARCHING DRUM STICKS | FIBER STICKS | MALLETS|
-|6 | STANDS | STEEL STAND | PLASTIC WHEELS | RUBBER STAND | WOODEN WHEELS|
+|2 | it should be portable or fixed? | it should be portable | Objective |   |  
+|3 | it should be user friendly or not? | user friendly | Objective |   |  
+|4 | it should hygenic? | yes | Objective |   |  
+|5 | music bot should be work on AC or DC current? | DC |   | functions |  
+|6 | what should be weight of music bot | less than 2 kg |   |   | Constraint
+|7 | what should be size of the bot? | dimensions:2ft x 2ft x2ft |   |   | Constraint
+|8 | what should be size of drum pads? | less than diameter of 40cm |   |   | constraint
+|9 | what should be cost of the music bot ? | try to make within Rs 5,000 |   |   | constraint
+|10 | which type of music should be ? | drum beats |   | functions |  
+|11 | it should have a indication or not? | indication will be there |   | functions |  
+|12 | what other features expected? | it can change patterns, it have different drum sound beat |   | functions |  
 
+# 1.2 Basic Survey and requirements
 
 
