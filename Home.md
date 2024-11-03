@@ -2,7 +2,7 @@
 
 
 
-|Serial Number | Name | USN | ROLL NO| DIVISION|
+|Sl No | Name | USN | ROLL NO| DIVISION|
 |-- | -- | -- | --|--|
 |1. | SANKET | 01FE24BAR032 | 1931|S|
 |2. | CHINMAY | 01FE24BAR033 | 1932|S|
